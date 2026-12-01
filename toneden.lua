@@ -945,7 +945,7 @@ wget.callbacks.finish = function(start_time, end_time, wall_time, numurls, total
   finish_item()
   local function submit_backfeed(items, key)
     local tries = 0
-    local maxtries = 5
+    local maxtries = 2
     while tries < maxtries do
       if killgrab then
         return false
